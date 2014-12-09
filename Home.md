@@ -8,5 +8,5 @@ Looked at pricing on Amazon AWS for storage optimized instances:
 
 Conclusions:
 
-1. Price of SSD is 10x the price of HDD
+1. Price of SSD is 12x the price of HDD
 1. Good thing HBase runs on HDDs
