@@ -5,4 +5,4 @@ In a production deployment the logical available storage will be smaller than th
 Most likely it's going to be Physical = 9x Logical:
 * 3x for hadoop block-level replication on HBase active cluster
 * 3x for hadoop block-level replication on HBase standby cluster, a replica in a different geographical region
-* 3x for hadoop block-level replication on a static file backup storage
+* 3x for hadoop block-level replication on a static hfile + hlog backup storage cluster
