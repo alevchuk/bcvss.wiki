@@ -1,0 +1,1 @@
+Running Hadoop/HBase on AWS https://www.youtube.com/watch?v=HaU43H_HlqM
